@@ -1,5 +1,4 @@
- 
-:root {
+ :root {
     --bg: #0F1B14;
     --surface: #16241B;
     --surface-raised: #1C2E21;
@@ -56,6 +55,17 @@ h1, h2, h3 {
     font-family: var(--font-display);
     font-weight: 600;
     letter-spacing: 0.01em;
+}
+
+section p {
+    margin-bottom: 1.4rem;
+    max-width: 42rem;
+    color: var(--text-muted);
+    font-size: 1.02rem;
+}
+
+section p:last-child {
+    margin-bottom: 0;
 }
  
 /* ============== HEADER / NAV ============== */
@@ -136,6 +146,10 @@ main {
     max-width: var(--max-width);
     margin: 0 auto;
     padding: 0 1.5rem;
+}
+
+section {
+    padding: 2.5rem 0;
 }
  
 .section-title {
@@ -350,14 +364,16 @@ body{
  
 .about-strip p {
     max-width: 42rem;
-    margin: 0 auto 1.25rem;
+    margin-bottom: 1.25rem;
     color: var(--text-muted);
     font-size: 1.02rem;
+    text-indent: 2rem;
 }
  
 .about-strip strong {
     color: var(--text);
 }
+
  
 .link-more {
     color: var(--gold);
@@ -418,4 +434,3 @@ body{
         scroll-behavior: auto !important;
     }
 }
- 
